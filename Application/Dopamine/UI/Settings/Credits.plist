@@ -317,6 +317,18 @@
 					<key>link</key>
 					<string>https://github.com/Revealer-team/Terminus</string>
 				</dict>
+				<dict>
+					<key>name</key>
+					<string>lara-f2 (Ping-2o)</string>
+					<key>link</key>
+					<string>https://github.com/Ping-2o/lara-f2</string>
+				</dict>
+				<dict>
+					<key>name</key>
+					<string>ios-offsets-db</string>
+					<key>link</key>
+					<string>https://github.com/Ping-2o/ios-offsets-db</string>
+				</dict>
 			</array>
 		</dict>
 		<dict>

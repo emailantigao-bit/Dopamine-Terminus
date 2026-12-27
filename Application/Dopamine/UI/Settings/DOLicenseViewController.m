@@ -93,6 +93,14 @@
             @"file": @"LICENSE_Terminus"
         },
         @{
+            @"name": @"lara-f2",
+            @"file": @"LICENSE_lara-f2"
+        },
+        @{
+            @"name": @"ios-offsets-db",
+            @"file": @"LICENSE_ios-offsets-db"
+        },
+        @{
             @"name": @"libgrabkernel2",
             @"file": @"LICENSE_libgrabkernel2"
         },

@@ -258,6 +258,8 @@
 		8C7E210E0000000000C0FFEE /* libjailbreak.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 8C3B2E03301BC1F400C979A6 /* libjailbreak.dylib */; platformFilter = ios; };
 		8C7E210F0000000000C0FFEE /* Terminus.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C7E30010000000000C0FFEE /* Terminus.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		8C7E21110000000000C0FFEE /* LICENSE_Terminus.md in Resources */ = {isa = PBXBuildFile; fileRef = 8C7E21100000000000C0FFEE /* LICENSE_Terminus.md */; };
+		8C7E21130000000000C0FFEE /* LICENSE_lara-f2.md in Resources */ = {isa = PBXBuildFile; fileRef = 8C7E21120000000000C0FFEE /* LICENSE_lara-f2.md */; };
+		8C7E21150000000000C0FFEE /* LICENSE_ios-offsets-db.md in Resources */ = {isa = PBXBuildFile; fileRef = 8C7E21140000000000C0FFEE /* LICENSE_ios-offsets-db.md */; };
 		8C7E40010000000000C0FFEE /* Terminus.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C7E30020000000000C0FFEE /* Terminus.m */; };
 		8C7E40020000000000C0FFEE /* krw.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C7E300B0000000000C0FFEE /* krw.m */; };
 		8C7E40030000000000C0FFEE /* krw_api.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C7E300C0000000000C0FFEE /* krw_api.m */; };
@@ -733,6 +735,8 @@
 		C075B0CB2B8F2BCE009A26BB /* th */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = th; path = th.lproj/Localizable.strings; sourceTree = "<group>"; };
 		8C7E21010000000000C0FFEE /* Terminus.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Terminus.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8C7E21100000000000C0FFEE /* LICENSE_Terminus.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = LICENSE_Terminus.md; sourceTree = "<group>"; };
+		8C7E21120000000000C0FFEE /* LICENSE_lara-f2.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = LICENSE_lara-f2.md; sourceTree = "<group>"; };
+		8C7E21140000000000C0FFEE /* LICENSE_ios-offsets-db.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = LICENSE_ios-offsets-db.md; sourceTree = "<group>"; };
 		8C7E30010000000000C0FFEE /* Terminus.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Terminus.h; sourceTree = "<group>"; };
 		8C7E30020000000000C0FFEE /* Terminus.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Terminus.m; sourceTree = "<group>"; };
 		8C7E30030000000000C0FFEE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -1519,6 +1523,8 @@
 				8C56D4CC2B7C118B001C03D3 /* LICENSE_kfd.md */,
 				8C5FA9702BDD81EF008C246F /* LICENSE_weightBufs.md */,
 				8C7E21100000000000C0FFEE /* LICENSE_Terminus.md */,
+				8C7E21120000000000C0FFEE /* LICENSE_lara-f2.md */,
+				8C7E21140000000000C0FFEE /* LICENSE_ios-offsets-db.md */,
 				8C296BAD2BE05914007C2AD1 /* LICENSE_plooshinit.md */,
 			);
 			path = Resources;
@@ -2205,6 +2211,8 @@
 				8C296BAE2BE05914007C2AD1 /* LICENSE_plooshinit.md in Resources */,
 				8C5FA9712BDD81EF008C246F /* LICENSE_weightBufs.md in Resources */,
 				8C7E21110000000000C0FFEE /* LICENSE_Terminus.md in Resources */,
+				8C7E21130000000000C0FFEE /* LICENSE_lara-f2.md in Resources */,
+				8C7E21150000000000C0FFEE /* LICENSE_ios-offsets-db.md in Resources */,
 				8CB94F052B59E17A0098BAFD /* basebin.tar in Resources */,
 				04DD0B592B7D19E60055DE4F /* Localizable.strings in Resources */,
 				04C246B32B74B65900E17924 /* PkgManagers.plist in Resources */,
