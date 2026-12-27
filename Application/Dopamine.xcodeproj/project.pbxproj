@@ -271,6 +271,7 @@
 		8C7E400B0000000000C0FFEE /* grabkernel.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C7E30190000000000C0FFEE /* grabkernel.m */; };
 		8C7E400C0000000000C0FFEE /* utils.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C7E301A0000000000C0FFEE /* utils.m */; };
 		8C7E400D0000000000C0FFEE /* partial.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C7E301D0000000000C0FFEE /* partial.m */; };
+		8C7E400E0000000000C0FFEE /* ed25519_verify.c in Sources */ = {isa = PBXBuildFile; fileRef = 8C7E30260000000000C0FFEE /* ed25519_verify.c */; };
 		8C7E40640000000000C0FFEE /* read_h12_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = file /* read_h12_template.hwx */; };
 		8C7E40650000000000C0FFEE /* read_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = file /* read_template.hwx */; };
 		8C7E40660000000000C0FFEE /* write_exact6_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = file /* write_exact6_template.hwx */; };
@@ -768,6 +769,8 @@
 		8C7E30220000000000C0FFEE /* zero_h12_template.hwx */ = {isa = PBXFileReference; lastKnownFileType = file; path = zero_h12_template.hwx; sourceTree = "<group>"; };
 		8C7E30230000000000C0FFEE /* zero_h18_template.hwx */ = {isa = PBXFileReference; lastKnownFileType = file; path = zero_h18_template.hwx; sourceTree = "<group>"; };
 		8C7E30240000000000C0FFEE /* zero_template.hwx */ = {isa = PBXFileReference; lastKnownFileType = file; path = zero_template.hwx; sourceTree = "<group>"; };
+		8C7E30250000000000C0FFEE /* ed25519_verify.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ed25519_verify.h; sourceTree = "<group>"; };
+		8C7E30260000000000C0FFEE /* ed25519_verify.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ed25519_verify.c; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -1572,6 +1575,8 @@
 				8C7E300D0000000000C0FFEE /* libkrw_conformance.m */,
 				8C7E300E0000000000C0FFEE /* target_profile.m */,
 				8C7E300F0000000000C0FFEE /* transport.m */,
+				8C7E30250000000000C0FFEE /* ed25519_verify.h */,
+				8C7E30260000000000C0FFEE /* ed25519_verify.c */,
 			);
 			path = krw;
 			sourceTree = "<group>";
@@ -2592,6 +2597,7 @@
 				8C7E400B0000000000C0FFEE /* grabkernel.m in Sources */,
 				8C7E400C0000000000C0FFEE /* utils.m in Sources */,
 				8C7E400D0000000000C0FFEE /* partial.m in Sources */,
+				8C7E400E0000000000C0FFEE /* ed25519_verify.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
