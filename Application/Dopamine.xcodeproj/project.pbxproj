@@ -274,13 +274,13 @@
 		8C7E400C0000000000C0FFEE /* utils.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C7E301A0000000000C0FFEE /* utils.m */; };
 		8C7E400D0000000000C0FFEE /* partial.m in Sources */ = {isa = PBXBuildFile; fileRef = 8C7E301D0000000000C0FFEE /* partial.m */; };
 		8C7E400E0000000000C0FFEE /* ed25519_verify.c in Sources */ = {isa = PBXBuildFile; fileRef = 8C7E30260000000000C0FFEE /* ed25519_verify.c */; };
-		8C7E40640000000000C0FFEE /* read_h12_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = file /* read_h12_template.hwx */; };
-		8C7E40650000000000C0FFEE /* read_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = file /* read_template.hwx */; };
-		8C7E40660000000000C0FFEE /* write_exact6_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = file /* write_exact6_template.hwx */; };
-		8C7E40670000000000C0FFEE /* write_max_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = file /* write_max_template.hwx */; };
-		8C7E40680000000000C0FFEE /* zero_h12_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = file /* zero_h12_template.hwx */; };
-		8C7E40690000000000C0FFEE /* zero_h18_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = file /* zero_h18_template.hwx */; };
-		8C7E406A0000000000C0FFEE /* zero_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = file /* zero_template.hwx */; };
+		8C7E40640000000000C0FFEE /* read_h12_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 8C7E301E0000000000C0FFEE /* read_h12_template.hwx */; };
+		8C7E40650000000000C0FFEE /* read_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 8C7E301F0000000000C0FFEE /* read_template.hwx */; };
+		8C7E40660000000000C0FFEE /* write_exact6_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 8C7E30200000000000C0FFEE /* write_exact6_template.hwx */; };
+		8C7E40670000000000C0FFEE /* write_max_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 8C7E30210000000000C0FFEE /* write_max_template.hwx */; };
+		8C7E40680000000000C0FFEE /* zero_h12_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 8C7E30220000000000C0FFEE /* zero_h12_template.hwx */; };
+		8C7E40690000000000C0FFEE /* zero_h18_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 8C7E30230000000000C0FFEE /* zero_h18_template.hwx */; };
+		8C7E406A0000000000C0FFEE /* zero_template.hwx in Resources */ = {isa = PBXBuildFile; fileRef = 8C7E30240000000000C0FFEE /* zero_template.hwx */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
